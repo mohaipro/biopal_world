@@ -1,0 +1,5 @@
+# Hey, this is the content of the file requirements.txt:
+# No external dependencies required for BioPal at this time.
+# All functionalities are implemented using Python's standard library.
+# If future versions require external packages, they will be listed here.
+# For now, users can install BioPal without needing to install any additional packages.
